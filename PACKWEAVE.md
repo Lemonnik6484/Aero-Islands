@@ -165,8 +165,8 @@
 - [Simple Voice Chat](https://modrinth.com/project/simple-voice-chat) `neoforge-1.21.1-2.6.27`
 - [Sinytra Connector](https://modrinth.com/project/connector) `2.0.0-beta.17+1.21.1`
 - [Sneaky Link](https://modrinth.com/project/sneaky-link) `3.0.0`
-- [Sodium](https://modrinth.com/project/sodium) `mc1.21.1-0.8.14-beta.3-neoforge`
-- [Sodium Extra](https://modrinth.com/project/sodium-extra) `mc1.21.1-0.9.6-beta.2+neoforge`
+- [Sodium](https://modrinth.com/project/sodium) `mc1.21.1-0.8.14-beta.2-neoforge`
+- [Sodium Extra](https://modrinth.com/project/sodium-extra) `mc1.21.1-0.9.6-beta.1+neoforge`
 - [Sound Physics Remastered](https://modrinth.com/project/sound-physics-remastered) `neoforge-1.21.1-1.5.2`
 - [Sound Physics: Aeronautics](https://modrinth.com/project/sound-physics-aeronautics) `2.0.1`
 - [spark](https://modrinth.com/project/spark) `1.10.124-neoforge-1.21.1`

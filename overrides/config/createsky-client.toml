@@ -1,5 +1,5 @@
 [clouds]
-	#Enable the new clouds. The vanilla Clouds video setting also turns them off (not with Distant Horizons installed)
+	#Clouds on or off (the vanilla Clouds setting doesn't change this)
 	enabled = true
 	#Y level of the cloud base. Vanilla clouds are at 192
 	# Default: 192
@@ -33,7 +33,7 @@
 	# Default: 1.0
 	# Range: 0.0 ~ 10.0
 	evolution = 1.0
-	#Cloud pattern seed. Clouds are synced to world time so the same seed gives everyone the same sky
+	#Cloud pattern seed. Same seed = same sky for everyone
 	# Default: 0
 	# Range: > -2147483648
 	seed = 0
@@ -45,6 +45,10 @@
 	# Default: 1.0
 	# Range: 0.3 ~ 2.0
 	brightness = 1.0
+	#Cloud brightness at night. Not used with shader packs
+	# Default: 0.6
+	# Range: 0.1 ~ 2.0
+	nightBrightness = 0.6
 
 [shadows]
 	cloudShadows = true

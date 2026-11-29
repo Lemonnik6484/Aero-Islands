@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "PtjYWJkn",
       "slug": "sodium-extra",
-      "versionId": "ET3GQTqe",
-      "versionNumber": "mc1.21.1-0.9.6-beta.2+neoforge",
-      "filename": "sodium-extra-neoforge-0.9.6-beta.2+mc1.21.1.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/PtjYWJkn/versions/ET3GQTqe/sodium-extra-neoforge-0.9.6-beta.2%2Bmc1.21.1.jar",
-      "sha1": "39829ee5100cf685c5d2ca2152968782efb499a7",
-      "sha512": "0f0e38a436d92e1d2ce4416c98ac50d6d0ffbfeb3cd13924cd2e52778fe35ecb70bbcd45c37dfe11192aa33b19f8308101ea34bcce25939e002784acf22b5d4c",
-      "fileSize": 483392
+      "versionId": "lNarSEh0",
+      "versionNumber": "mc1.21.1-0.9.6-beta.1+neoforge",
+      "filename": "sodium-extra-neoforge-0.9.6-beta.1+mc1.21.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/PtjYWJkn/versions/lNarSEh0/sodium-extra-neoforge-0.9.6-beta.1%2Bmc1.21.1.jar",
+      "sha1": "d9897a4e2d387ebffd97c36c7ba9d10a5fd14b5c",
+      "sha512": "9c7eecb3e812ce723275522566c639c84c2b484adcd4ef22be969bceb753a4e5a2007e225b572e6b4ca0465d7b1d868e6355599502594e5ab627a80a13703474",
+      "fileSize": 483381
     }
   },
   "dependents": [],
