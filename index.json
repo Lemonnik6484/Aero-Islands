@@ -273,10 +273,6 @@
       "sha1": "b4d90a55e61aa6240c79fe80a66d956a0b081933"
     },
     {
-      "path": "content/mods/distanthorizons.json",
-      "sha1": "33be7776a5e4d732e90c973ae7c0b52a28e20686"
-    },
-    {
       "path": "content/mods/dragonlib.json",
       "sha1": "734c409ab4890f9f3c6c830236e330b1e46acbb8"
     },
@@ -367,10 +363,6 @@
     {
       "path": "content/mods/geckolib.json",
       "sha1": "d68a33550ad6527ee74f0ec206cc03d96f5b4990"
-    },
-    {
-      "path": "content/mods/gla.json",
-      "sha1": "1c8eb6a5e896f8f61ea7dbf7b50766f7b5b8d733"
     },
     {
       "path": "content/mods/gputape.json",
