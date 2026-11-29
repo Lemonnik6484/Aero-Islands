@@ -1,0 +1,23 @@
+{
+  "name": "Tyr's Fluid Void Stuff",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "fXXYl7Tv",
+      "slug": "tyrs-fluid-void-stuff",
+      "versionId": "ttoLNxNi",
+      "versionNumber": "1.0.1",
+      "filename": "tyrsfluidvoidstuff-1.0.1.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/fXXYl7Tv/versions/ttoLNxNi/tyrsfluidvoidstuff-1.0.1.jar",
+      "sha1": "8090db25d1306bf0ed240d538619bac0f6bcedef",
+      "sha512": "28aac89af7daebf96fd16c0835fbaa57907595d9db95314190d1895c56f594fff32b4746c4a82bcab9fd8e84862eab620254171a107aad0785fb1553212f5488",
+      "fileSize": 23157
+    }
+  },
+  "dependents": [],
+  "clientSide": "optional",
+  "serverSide": "optional"
+}

@@ -181,10 +181,10 @@
 - [ToadLib](https://modrinth.com/project/toadlib) `1.3.2-1.21-1.21.1-neo`
 - [Tree Physics](https://modrinth.com/project/tree-physics) `neoforge-2.4`
 - [TT20 (TPS Fixer)](https://modrinth.com/project/tt20) `0.9.3`
+- [Tyr's Fluid Void Stuff](https://modrinth.com/project/tyrs-fluid-void-stuff) `1.0.1`
 - [Veil](https://modrinth.com/project/veil) `4.5.2`
 - [Verdant](https://modrinth.com/project/verdant-mod) `1.21.1-0.2.0`
 - [vista](https://modrinth.com/project/vista_tv) `1.21.1-5.6.10`
-- [Void Water](https://modrinth.com/project/void-water) `1.0.2`
 - [voxy](https://modrinth.com/project/voxy) `0.2.16-beta`
 - [WildSprout: Plains](https://modrinth.com/project/wildsprout-plains) `1.3.0`
 - [Xaero's Minimap](https://modrinth.com/project/xaeros-minimap) `neoforge-1.21.1-26.6.0`
