@@ -1866,7 +1866,7 @@
     },
     {
       "path": "overrides/config/voicechat/voicechat-server.properties",
-      "sha1": "ad599ca385fcb32ef13cdd3a25a04bd2c8503f39"
+      "sha1": "78279074aff5fe490490c17979538000a359f708"
     },
     {
       "path": "overrides/config/void_water-server.toml",
