@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "zuARv1N7",
       "slug": "vista_tv",
-      "versionId": "zUyQJTfl",
-      "versionNumber": "1.21.1-5.6.10",
-      "filename": "vista-1.21.1-5.6.10-neoforge.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/zuARv1N7/versions/zUyQJTfl/vista-1.21.1-5.6.10-neoforge.jar",
-      "sha1": "a2f00fcf8a7eb8568540f1f8ca1bc3393b3e7917",
-      "sha512": "d99f911bb2f862e34e0825c20214cb2b05e758c1186ea87e699c386ea6f5cd7924c544b603fd2f76889cc4b75ab7b0344f0bb4141854b62cab13efb657efcc19",
-      "fileSize": 5888830
+      "versionId": "SSm9iQek",
+      "versionNumber": "1.21.1-5.6.12",
+      "filename": "vista-1.21.1-5.6.12-neoforge.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/zuARv1N7/versions/SSm9iQek/vista-1.21.1-5.6.12-neoforge.jar",
+      "sha1": "b85906b03c8a35e0e1ddf2410b0bd40176354117",
+      "sha512": "76f47755b0c98bc0e0b7b8d9146095c651bb63ed6ac8260af37d3857a0a0b7092128a8654161e619cb9be7aea87b1d579cd060a983776b64648db28f3e5ce4eb",
+      "fileSize": 5889963
     }
   },
   "dependents": [],

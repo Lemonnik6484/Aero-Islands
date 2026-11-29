@@ -8,12 +8,12 @@
     "curseforge": {
       "id": "1809901",
       "slug": "create-sky",
-      "versionId": "9647228",
-      "versionNumber": "createsky-0.1.0.jar",
-      "filename": "createskys-0.1.0.jar",
-      "downloadUrl": "https://edge.forgecdn.net/files/9647/228/createskys-0.1.0.jar",
-      "sha1": "4096d1f79b89c20dc828d0833739e9400e6e955a",
-      "fileSize": 108544
+      "versionId": "9772735",
+      "versionNumber": "createsky-0.1.2.jar",
+      "filename": "createsky-0.1.2.jar",
+      "downloadUrl": "https://edge.forgecdn.net/files/9772/735/createsky-0.1.2.jar",
+      "sha1": "f63505a620ea2ff05e9eddc1f57a9dd66ce8f7ce",
+      "fileSize": 128209
     }
   },
   "dependents": [],

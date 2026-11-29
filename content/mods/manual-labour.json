@@ -8,13 +8,13 @@
     "modrinth": {
       "id": "kCbtgaek",
       "slug": "manual-labour",
-      "versionId": "LtQ3RH9g",
-      "versionNumber": "2.6.1-1.21.1",
-      "filename": "manual_labour-1.21.1-2.6.1.jar",
-      "downloadUrl": "https://cdn.modrinth.com/data/kCbtgaek/versions/LtQ3RH9g/manual_labour-1.21.1-2.6.1.jar",
-      "sha1": "9f35bcbe603a10b5033273f39397dc67622357eb",
-      "sha512": "9b5d2617403d62a912166755d69e8ad7a777402b4bce5d509c4208a8ef99625854ebe8af93bf39c23e9e944690c926caca5bff2de19d9431dc430bd59e293454",
-      "fileSize": 2395334
+      "versionId": "yVWGaAP4",
+      "versionNumber": "2.6.3-1.21.1",
+      "filename": "manual_labour-1.21.1-2.6.3.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/kCbtgaek/versions/yVWGaAP4/manual_labour-1.21.1-2.6.3.jar",
+      "sha1": "1e6d348809cfd8565334a6522794ab4093bb96ab",
+      "sha512": "f395569775dc49c71769449fbc3d00e70a7dd9b8e6b6246a0d04a47578ff614e4e32a2584f3f9b8982604efdfb5fc1642bcbf432b7f468c264cef3b910fc77e3",
+      "fileSize": 2395404
     }
   },
   "dependents": [],

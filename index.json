@@ -38,11 +38,11 @@
     },
     {
       "path": "content/mods/amendments.json",
-      "sha1": "ef857e078a33980212813ab505de33a6f54ff6ae"
+      "sha1": "c737b862357426c9e414c255b8bf3079acdfa384"
     },
     {
       "path": "content/mods/analog-audio.json",
-      "sha1": "c4e59f953cda09e28623b20fac8d6babdfa95e72"
+      "sha1": "65d28b83c3caf5bdd7a5e05e966548dabc429c25"
     },
     {
       "path": "content/mods/appleskin.json",
@@ -54,7 +54,7 @@
     },
     {
       "path": "content/mods/asyncparticles.json",
-      "sha1": "8d47a63026c0d803cec06cbf3bee17d18d775161"
+      "sha1": "23c1d4efa82db3f29721eb8a35c24958ab5732e1"
     },
     {
       "path": "content/mods/athena-ctm.json",
@@ -74,7 +74,7 @@
     },
     {
       "path": "content/mods/bathymetry.json",
-      "sha1": "e3cefeec9211c0e75b2d33c9f8f2842e877a9595"
+      "sha1": "03feef6e2af02f4c7045fbaf43124d2521d2578a"
     },
     {
       "path": "content/mods/better-advanced-tooltips.json",
@@ -138,7 +138,7 @@
     },
     {
       "path": "content/mods/controlling.json",
-      "sha1": "8186006ede3e1d54e6b01519383fa47e31a8e0bd"
+      "sha1": "b37f0cb1104e784fb35bfc798f765c6bc432d96c"
     },
     {
       "path": "content/mods/cool-rain-reforged.json",
@@ -178,11 +178,11 @@
     },
     {
       "path": "content/mods/create-big-cannons.json",
-      "sha1": "097d411c5613e691224823d4017c56a284f58083"
+      "sha1": "3339d3114aba34dcb50f3e9e49e3e612f885f6ae"
     },
     {
       "path": "content/mods/create-connected.json",
-      "sha1": "09b2beb952365fb1573942118dd587dc88d6b9ea"
+      "sha1": "39c8a8c6231d6809c43975ddcfff281fc8d8b015"
     },
     {
       "path": "content/mods/create-design-n-decor.json",
@@ -214,7 +214,7 @@
     },
     {
       "path": "content/mods/create-radars.json",
-      "sha1": "f1beddfd3007213abfa3426e3261110669debdb4"
+      "sha1": "e7efe5a11afbe629726b1d0fab9094587a88cf4b"
     },
     {
       "path": "content/mods/create-simulated-additions.json",
@@ -222,7 +222,7 @@
     },
     {
       "path": "content/mods/create-sky.json",
-      "sha1": "5cce6d2a16ac3ef3c02d0d607a626c14dc2a1c5a"
+      "sha1": "f43deb36cbf29d6d9f26d3df6881b2a43960706c"
     },
     {
       "path": "content/mods/create-smart-bounds.json",
@@ -246,7 +246,7 @@
     },
     {
       "path": "content/mods/create.json",
-      "sha1": "b1855a9319daeb29f1bc2f333aef71b32db81093"
+      "sha1": "793280f730009d31feb93d7dd6f7599ebbe93299"
     },
     {
       "path": "content/mods/createbetterfps.json",
@@ -258,7 +258,7 @@
     },
     {
       "path": "content/mods/curios.json",
-      "sha1": "4c9aba7e30a8fa493d6d5322ebcfc493f7660bfb"
+      "sha1": "b142105701bd2c1f3ce54684beaef122c794dc6d"
     },
     {
       "path": "content/mods/dcintegration.json",
@@ -271,10 +271,6 @@
     {
       "path": "content/mods/diabolical-islands.json",
       "sha1": "b4d90a55e61aa6240c79fe80a66d956a0b081933"
-    },
-    {
-      "path": "content/mods/distanthorizons.json",
-      "sha1": "33be7776a5e4d732e90c973ae7c0b52a28e20686"
     },
     {
       "path": "content/mods/dragonlib.json",
@@ -318,7 +314,7 @@
     },
     {
       "path": "content/mods/fancymenu.json",
-      "sha1": "b0a041a2f6e9018af70fd2040613774462de54d9"
+      "sha1": "93c1897500bfcf373c878f29d7e3e777c9447fca"
     },
     {
       "path": "content/mods/farmers-delight.json",
@@ -338,7 +334,7 @@
     },
     {
       "path": "content/mods/flashback-neoforge-fixed.json",
-      "sha1": "488d8bf8e0a74ab2ed9503f1807ba064def5a06c"
+      "sha1": "2a89685b6862a906b8d7ae384b972cca166a729f"
     },
     {
       "path": "content/mods/flashback.json",
@@ -366,11 +362,7 @@
     },
     {
       "path": "content/mods/geckolib.json",
-      "sha1": "d68a33550ad6527ee74f0ec206cc03d96f5b4990"
-    },
-    {
-      "path": "content/mods/gla.json",
-      "sha1": "1c8eb6a5e896f8f61ea7dbf7b50766f7b5b8d733"
+      "sha1": "1b37f4fa8e94ec7892aa02016be581d2e8a7ba59"
     },
     {
       "path": "content/mods/gputape.json",
@@ -402,7 +394,7 @@
     },
     {
       "path": "content/mods/jei.json",
-      "sha1": "dcf9d8ff4c97009f2bd9007be2300a6d589f7111"
+      "sha1": "0ef5db4dba09bff8e64d7642962a3482c326cc99"
     },
     {
       "path": "content/mods/just-dandy.json",
@@ -462,11 +454,11 @@
     },
     {
       "path": "content/mods/lod-server-support.json",
-      "sha1": "df418f0ffea38681521359dbbaae0281823a32eb"
+      "sha1": "d01de36f0c401c4b82edbe4cfefcbbe50e58e1bc"
     },
     {
       "path": "content/mods/manual-labour.json",
-      "sha1": "0292cdaf13600a3b308819473e8f7399f8c34b0c"
+      "sha1": "a94e6fa0a866c86055a9d4248f6af586ab3c5fb5"
     },
     {
       "path": "content/mods/melody.json",
@@ -478,7 +470,7 @@
     },
     {
       "path": "content/mods/moonlight.json",
-      "sha1": "ae239de0903d1d08f4365a6ee050002bc5d5ed9e"
+      "sha1": "6db0fbd44bf226dcbd7998a032a96bf3c89687bb"
     },
     {
       "path": "content/mods/mossylib.json",
@@ -562,7 +554,7 @@
     },
     {
       "path": "content/mods/reeses-sodium-options.json",
-      "sha1": "a3d68baf8658c2369a17b33970b2ea79d6c4bbf0"
+      "sha1": "5e09fb54f1ab3b61cad16c3f3c9e5528eed0be43"
     },
     {
       "path": "content/mods/reliable-advancements.json",
@@ -574,7 +566,7 @@
     },
     {
       "path": "content/mods/reliable-gliders.json",
-      "sha1": "311032c6e2cd8cfd236ca1b7595242650fe8222a"
+      "sha1": "6cfffe58a7fe483081af3c2b52fdce45883a5d30"
     },
     {
       "path": "content/mods/reliable-recipes.json",
@@ -582,7 +574,7 @@
     },
     {
       "path": "content/mods/reliable-remover.json",
-      "sha1": "5940b7dde4f7d7a00458ac988d934ff4596d2cb3"
+      "sha1": "73b230de68e3ff47bb867b2130632a33ee3b2b70"
     },
     {
       "path": "content/mods/resourceful-lib.json",
@@ -654,11 +646,11 @@
     },
     {
       "path": "content/mods/sodium-extra.json",
-      "sha1": "fd0f73083c23d5c52412152f11cd8f6d4c72156e"
+      "sha1": "4a82af4c1d88df73da338957ac0a960ed388d266"
     },
     {
       "path": "content/mods/sodium.json",
-      "sha1": "81faecd0bec40546e984a250da257adeca51812a"
+      "sha1": "e9f0146490fe14b49d1f9de0a3bdcd12cff79a9e"
     },
     {
       "path": "content/mods/sound-physics-aeronautics.json",
@@ -674,7 +666,7 @@
     },
     {
       "path": "content/mods/ssrd.json",
-      "sha1": "8c7c7c04bb94943f7aeb71922776e850fee157ca"
+      "sha1": "cac6fedc080b14c68ba975a94b71df3173e53543"
     },
     {
       "path": "content/mods/structurify.json",
@@ -726,7 +718,7 @@
     },
     {
       "path": "content/mods/vista_tv.json",
-      "sha1": "ba0f1e5cec91b6e28e65262e86d411c1536ee330"
+      "sha1": "b274db907332e96c7a2543a6d8ff01b3a0e579ac"
     },
     {
       "path": "content/mods/voxy.json",

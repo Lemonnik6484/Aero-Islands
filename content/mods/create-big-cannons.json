@@ -17,7 +17,9 @@
       "fileSize": 3771506
     }
   },
-  "dependents": [],
+  "dependents": [
+    "BLu2Yqfq"
+  ],
   "clientSide": "required",
   "serverSide": "required"
 }
