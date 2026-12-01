@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "id": "exposure_polaroid:instant_camera"
+    },
+    "title": "Lights, camera, action!",
+    "description": "Get an instant camera AKA polaroid",
+    "frame": "task"
+  },
+  "criteria": {
+    "impossible": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "exposure_polaroid:instant_camera"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "cp:camera",
+  "parents": [
+    "cp:camera"
+  ],
+  "requirements": [
+    [
+      "impossible"
+    ]
+  ]
+}

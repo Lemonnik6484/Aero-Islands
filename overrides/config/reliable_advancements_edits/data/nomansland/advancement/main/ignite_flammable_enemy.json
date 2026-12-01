@@ -1,0 +1,24 @@
+{
+  "criteria": {
+    "ignite_flammable_entity": {
+      "trigger": "nomansland:ignite_flammable_entity"
+    }
+  },
+  "requirements": [
+    [
+      "ignite_flammable_entity"
+    ]
+  ],
+  "parent": "minecraft:adventure/kill_a_mob",
+  "display": {
+    "icon": {
+      "id": "nomansland:resin_oil_bottle"
+    },
+    "title": "Grossly Incandescent",
+    "description": "Set an enemy on fire after dousing it in Resin Oil",
+    "frame": "task"
+  },
+  "parents": [
+    "minecraft:adventure/kill_a_mob"
+  ]
+}

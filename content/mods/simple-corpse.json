@@ -1,0 +1,23 @@
+{
+  "name": "Simple Corpse",
+  "side": "auto",
+  "explicit": true,
+  "disabled": false,
+  "preferred": "modrinth",
+  "sources": {
+    "modrinth": {
+      "id": "l2IanFwi",
+      "slug": "simple-corpse",
+      "versionId": "hAduGNLP",
+      "versionNumber": "1.9.0",
+      "filename": "simplecorpse-1.21.1-1.9.0.jar",
+      "downloadUrl": "https://cdn.modrinth.com/data/l2IanFwi/versions/hAduGNLP/simplecorpse-1.21.1-1.9.0.jar",
+      "sha1": "4882e72f53f5bbf49ecc4628ad2eb5324dacead8",
+      "sha512": "c54339b2d51651d2cf6f488a7c636481c7affc797b46c4b3a7592331d5579600c701b8a452f56bc08f09ce74df886c650f86fb171e82e6442f69be1610a9f953",
+      "fileSize": 411569
+    }
+  },
+  "dependents": [],
+  "clientSide": "required",
+  "serverSide": "required"
+}

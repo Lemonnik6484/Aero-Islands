@@ -1,6 +1,6 @@
 # Aero Islands
 
-**Minecraft 1.21.1 · NeoForge 21.1.267**, 182 mods (4 dependencies), 1 resource pack, 1 data pack
+**Minecraft 1.21.1 · NeoForge 21.1.267**, 183 mods (4 dependencies), 1 resource pack, 1 data pack
 
 ## Contents
 
@@ -81,6 +81,7 @@
 - [Enchantment Descriptions](https://modrinth.com/project/enchantment-descriptions) `21.1.11`
 - [Entity Culling](https://modrinth.com/project/entityculling) `1.12.2`
 - [Exposure](https://modrinth.com/project/exposure) `1.9.21`
+- [Exposure: Polaroid](https://modrinth.com/project/exposure-polaroid) `1.1.6`
 - [FancyMenu](https://modrinth.com/project/fancymenu) `3.10.0-1.21.1-neoforge`
 - [Farmer's Delight](https://modrinth.com/project/farmers-delight) `1.21.1-1.3.4`
 - [Fast IP Ping](https://modrinth.com/project/fast-ip-ping) `v1.0.12-mc1.21.1-neoforge`
@@ -155,13 +156,12 @@
 - [Sable CleanUp](https://modrinth.com/project/sable-cleanup) `0.4.0`
 - [Sable Pathfinder](https://modrinth.com/project/sable-pathfinder) `1.4.0`
 - [Sable: Cool Rain](https://modrinth.com/project/sable-cool-rain) `1.0.1+1.21.1+neoforge`
-- [Sable: Ragdoll Corpse](https://modrinth.com/project/sable-ragdoll-corpse) `0.4.0`
-- [Sable: Ragdolls](https://modrinth.com/project/sable-ragdolls) `0.8.1`
 - [Screenshot to Clipboard](https://modrinth.com/project/screenshot-to-clipboard) `1.0.10+neoforge`
 - [Searchables](https://modrinth.com/project/searchables) `1.0.2`
 - [SeeU](https://modrinth.com/project/seeu) `0.9.6`
 - [Separate Sable Render Distance (Create Aeronautics Addon)](https://modrinth.com/project/ssrd) `1.8.8`
 - [Signs Faster](https://modrinth.com/project/sf-plus) `1.0.1`
+- [Simple Corpse](https://modrinth.com/project/simple-corpse) `1.9.0`
 - [Simple Voice Chat](https://modrinth.com/project/simple-voice-chat) `neoforge-1.21.1-2.6.27`
 - [Sinytra Connector](https://modrinth.com/project/connector) `2.0.0-beta.17+1.21.1`
 - [Sneaky Link](https://modrinth.com/project/sneaky-link) `3.0.0`
@@ -181,6 +181,7 @@
 - [TT20 (TPS Fixer)](https://modrinth.com/project/tt20) `0.9.3`
 - [Tyr's Fluid Void Stuff](https://modrinth.com/project/tyrs-fluid-void-stuff) `1.0.1`
 - [Veil](https://modrinth.com/project/veil) `4.5.2`
+- [Vercte's Satchels](https://modrinth.com/project/vercte-satchels) `1.2.0`
 - [Verdant](https://modrinth.com/project/verdant-mod) `1.21.1-0.2.0`
 - [vista](https://modrinth.com/project/vista_tv) `1.21.1-5.6.10`
 - [voxy](https://modrinth.com/project/voxy) `0.2.16-beta`

@@ -232,12 +232,28 @@
           -152
         ],
         "cp:backpack": [
-          -84,
-          -57
+          -98,
+          -83
         ],
         "cp:glider": [
           111,
           -18
+        ],
+        "cp:satchel": [
+          -62,
+          -43
+        ],
+        "cp:camera": [
+          -82,
+          25
+        ],
+        "all_with_you:full_backpack_copy": [
+          -146,
+          -124
+        ],
+        "cp:polaroid": [
+          -135,
+          53
         ]
       }
     },
@@ -378,10 +394,20 @@
       ]
     },
     "minecraft:adventure/root": {
+      "background": "minecraft:textures/gui/advancements/backgrounds/adventure.png",
+      "index": 1,
+      "roots": [
+        "minecraft:adventure/root",
+        "all_with_you:full_backpack",
+        "nomansland:main/collect_ancient_tools",
+        "nomansland:main/dream_friend_moon",
+        "nomansland:main/meet_friend_moon",
+        "nomansland:main/buddy_ascension"
+      ],
       "positions": {
         "minecraft:adventure/crafters_crafting_crafters": [
-          -36,
-          447
+          -55,
+          462
         ],
         "minecraft:adventure/root": [
           -98,
@@ -436,8 +462,244 @@
           469
         ],
         "minecraft:adventure/brush_armadillo": [
-          111,
-          504
+          -53,
+          540
+        ],
+        "minecraft:adventure/read_power_of_chiseled_bookshelf": [
+          -174,
+          456
+        ],
+        "supplementaries:adventure/road_sign": [
+          -71,
+          557
+        ],
+        "minecraft:adventure/play_jukebox_in_meadows": [
+          -166,
+          696
+        ],
+        "minecraft:adventure/sniper_duel": [
+          41,
+          293
+        ],
+        "minecraft:adventure/hero_of_the_village": [
+          -287,
+          638
+        ],
+        "nomansland:main/when_pigs_fly": [
+          -3,
+          722
+        ],
+        "exposure:adventure/piercing_gaze": [
+          -302,
+          159
+        ],
+        "exposure:adventure/photos_of_spider_man": [
+          -310,
+          65
+        ],
+        "minecraft:adventure/bullseye": [
+          125,
+          244
+        ],
+        "minecraft:adventure/summon_iron_golem": [
+          53,
+          621
+        ],
+        "exposure:adventure/wildlife_archivist": [
+          -99,
+          194
+        ],
+        "nomansland:main/explode_ore": [
+          -167,
+          575
+        ],
+        "exposure:adventure/lights_up": [
+          -415,
+          200
+        ],
+        "nomansland:main/ignite_flammable_enemy": [
+          212,
+          449
+        ],
+        "minecraft:adventure/sleep_in_bed": [
+          -122,
+          611
+        ],
+        "minecraft:adventure/trim_with_all_exclusive_armor_patterns": [
+          227,
+          501
+        ],
+        "minecraft:adventure/very_very_frightening": [
+          226,
+          232
+        ],
+        "exposure:adventure/void": [
+          -459,
+          254
+        ],
+        "exposure:adventure/complex_composite_compound": [
+          -329,
+          318
+        ],
+        "exposure:adventure/moment_in_time": [
+          -241,
+          120
+        ],
+        "nomansland:main/find_ancient_city": [
+          -98,
+          574
+        ],
+        "minecraft:adventure/kill_all_mobs": [
+          120,
+          142
+        ],
+        "minecraft:adventure/lightning_rod_with_villager_no_fire": [
+          32,
+          362
+        ],
+        "minecraft:adventure/trade": [
+          -73,
+          605
+        ],
+        "minecraft:adventure/spyglass_at_ghast": [
+          -298,
+          567
+        ],
+        "minecraft:adventure/trim_with_any_armor_pattern": [
+          150,
+          476
+        ],
+        "minecraft:adventure/voluntary_exile": [
+          -232,
+          598
+        ],
+        "nomansland:main/buddy_ascension": [
+          128,
+          945
+        ],
+        "nomansland:main/collect_ancient_tools": [
+          64,
+          918
+        ],
+        "all_with_you:obtain_backpack": [
+          207,
+          719
+        ],
+        "nomansland:main/meet_friend_moon": [
+          96,
+          945
+        ],
+        "exposure:adventure/splitting_the_photon": [
+          -252,
+          288
+        ],
+        "minecraft:adventure/walk_on_powder_snow_with_leather_boots": [
+          -77,
+          668
+        ],
+        "minecraft:adventure/craft_decorated_pot_using_only_sherds": [
+          66,
+          552
+        ],
+        "supplementaries:adventure/globe": [
+          31,
+          583
+        ],
+        "minecraft:adventure/salvage_sherd": [
+          16,
+          512
+        ],
+        "minecraft:adventure/spyglass_at_parrot": [
+          -244,
+          507
+        ],
+        "nomansland:main/find_alchemist_ruins": [
+          20,
+          849
+        ],
+        "minecraft:adventure/throw_trident": [
+          186,
+          284
+        ],
+        "exposure:adventure/family_portrait": [
+          -156,
+          140
+        ],
+        "minecraft:adventure/totem_of_undying": [
+          230,
+          343
+        ],
+        "nomansland:main/kill_anchored_mob": [
+          277,
+          407
+        ],
+        "nomansland:main/dream_friend_moon": [
+          66,
+          946
+        ],
+        "minecraft:adventure/kill_a_mob": [
+          155,
+          389
+        ],
+        "minecraft:adventure/honey_block_slide": [
+          -162,
+          523
+        ],
+        "minecraft:adventure/adventuring_time": [
+          -226,
+          657
+        ],
+        "supplementaries:adventure/cannon": [
+          -184,
+          103
+        ],
+        "exposure:adventure/spotlight": [
+          -346,
+          233
+        ],
+        "minecraft:adventure/shoot_arrow": [
+          118,
+          318
+        ],
+        "minecraft:adventure/kill_mob_near_sculk_catalyst": [
+          169,
+          174
+        ],
+        "exposure_polaroid:adventure/instant_classic": [
+          -119,
+          155
+        ],
+        "minecraft:adventure/spyglass_at_dragon": [
+          -357,
+          615
+        ],
+        "all_with_you:full_backpack": [
+          277,
+          934
+        ],
+        "exposure:adventure/exposed_paparazzi": [
+          -435,
+          139
+        ],
+        "minecraft:adventure/trade_at_world_height": [
+          13,
+          658
+        ],
+        "exposure:adventure/exposure": [
+          -178,
+          242
+        ],
+        "exposure:adventure/spooky_silly_skeletons": [
+          -329,
+          113
+        ],
+        "exposure:adventure/unforeseen_consequences": [
+          -397,
+          76
+        ],
+        "minecraft:adventure/fall_from_world_height": [
+          32,
+          168
         ]
       }
     },
@@ -952,6 +1214,258 @@
           -7
         ]
       }
+    },
+    "farmersdelight:main/root": {
+      "positions": {
+        "farmersdelight:main/root": [
+          -19,
+          97
+        ],
+        "farmersdelight:main/craft_knife": [
+          -77,
+          16
+        ],
+        "farmersdelight:main/get_fd_seed": [
+          -79,
+          142
+        ],
+        "farmersdelight:main/place_campfire": [
+          48,
+          56
+        ],
+        "farmersdelight:main/use_cutting_board": [
+          -157,
+          -29
+        ],
+        "farmersdelight:main/get_ham": [
+          -229,
+          5
+        ],
+        "farmersdelight:main/harvest_straw": [
+          -177,
+          48
+        ],
+        "farmersdelight:main/place_organic_compost": [
+          -233,
+          84
+        ],
+        "farmersdelight:main/get_rich_soil": [
+          -281,
+          133
+        ],
+        "farmersdelight:main/get_mushroom_colony": [
+          -155,
+          118
+        ],
+        "farmersdelight:main/harvest_ropelogged_tomato": [
+          -152,
+          206
+        ],
+        "farmersdelight:main/plant_all_crops": [
+          27,
+          241
+        ],
+        "farmersdelight:main/hit_raider_with_rotten_tomato": [
+          -199,
+          239
+        ],
+        "farmersdelight:main/plant_rice": [
+          -15,
+          177
+        ],
+        "farmersdelight:main/place_cooking_pot": [
+          84,
+          -4
+        ],
+        "farmersdelight:main/obtain_netherite_knife": [
+          -135,
+          -127
+        ],
+        "onion_onion:main/onion_ghast": [
+          -200,
+          -94
+        ],
+        "onion_onion:main/onion_ninja": [
+          -250,
+          -155
+        ],
+        "farmersdelight:main/eat_nourishing_food": [
+          156,
+          -22
+        ],
+        "farmersdelight:main/place_feast": [
+          224,
+          -6
+        ],
+        "farmersdelight:main/master_chef": [
+          304,
+          -39
+        ],
+        "farmersdelight:main/use_skillet": [
+          132,
+          73
+        ],
+        "farmersdelight:main/place_skillet": [
+          225,
+          100
+        ]
+      }
+    },
+    "minecraft:husbandry/root": {
+      "positions": {
+        "minecraft:husbandry/ride_a_boat_with_a_goat": [
+          -103,
+          259
+        ],
+        "minecraft:husbandry/plant_seed": [
+          -30,
+          158
+        ],
+        "minecraft:husbandry/balanced_diet": [
+          -89,
+          183
+        ],
+        "minecraft:husbandry/obtain_netherite_hoe": [
+          -75,
+          128
+        ],
+        "supplementaries:husbandry/sus_stew": [
+          -22,
+          94
+        ],
+        "minecraft:husbandry/obtain_sniffer_egg": [
+          99,
+          215
+        ],
+        "minecraft:husbandry/feed_snifflet": [
+          133,
+          172
+        ],
+        "minecraft:husbandry/plant_any_sniffer_seed": [
+          207,
+          196
+        ],
+        "minecraft:husbandry/make_a_sign_glow": [
+          -110,
+          314
+        ],
+        "minecraft:husbandry/safely_harvest_honey": [
+          115,
+          304
+        ],
+        "minecraft:husbandry/wax_on": [
+          177,
+          285
+        ],
+        "minecraft:husbandry/wax_off": [
+          235,
+          274
+        ],
+        "verdant:verdant/weeds": [
+          -50,
+          219
+        ],
+        "minecraft:husbandry/fishy_business": [
+          67,
+          173
+        ],
+        "minecraft:husbandry/tactical_fishing": [
+          110,
+          116
+        ],
+        "minecraft:husbandry/axolotl_in_a_bucket": [
+          175,
+          129
+        ],
+        "minecraft:husbandry/kill_axolotl_target": [
+          216,
+          89
+        ],
+        "minecraft:husbandry/breed_an_animal": [
+          136,
+          240
+        ],
+        "minecraft:husbandry/bred_all_animals": [
+          258,
+          230
+        ],
+        "supplementaries:husbandry/angry_birds": [
+          -52,
+          347
+        ],
+        "minecraft:husbandry/allay_deliver_item_to_player": [
+          11,
+          174
+        ],
+        "vista:husbandry/absolute_cinema": [
+          -13,
+          391
+        ],
+        "minecraft:husbandry/allay_deliver_cake_to_note_block": [
+          29,
+          88
+        ],
+        "minecraft:husbandry/silk_touch_nest": [
+          84,
+          377
+        ],
+        "supplementaries:husbandry/soap": [
+          44,
+          336
+        ],
+        "minecraft:husbandry/tadpole_in_a_bucket": [
+          156,
+          382
+        ],
+        "minecraft:husbandry/froglights": [
+          280,
+          323
+        ],
+        "minecraft:husbandry/leash_all_frog_variants": [
+          229,
+          362
+        ],
+        "minecraft:husbandry/tame_an_animal": [
+          120,
+          477
+        ],
+        "minecraft:husbandry/complete_catalogue": [
+          173,
+          435
+        ],
+        "minecraft:husbandry/remove_wolf_armor": [
+          107,
+          418
+        ],
+        "minecraft:husbandry/repair_wolf_armor": [
+          136,
+          551
+        ],
+        "minecraft:husbandry/whole_pack": [
+          204,
+          500
+        ],
+        "supplementaries:husbandry/turn_table": [
+          -150,
+          196
+        ],
+        "supplementaries:husbandry/wrench": [
+          -230,
+          305
+        ],
+        "nomansland:main/tree_juice": [
+          -217,
+          240
+        ],
+        "verdant:verdant/flower_crown": [
+          -154,
+          373
+        ],
+        "verdant:verdant/moss": [
+          -76,
+          437
+        ]
+      }
     }
   },
   "deleted_advancements": {
@@ -1008,6 +1522,78 @@
       "tab": "create_connected:root",
       "title": "{\"translate\":\"advancement.create_connected.pulse_generator_infinite_loop\"}",
       "icon": "create_connected:incomplete_control_chip"
+    },
+    "supplementaries:adventure/road_sign": {
+      "owner": "reliable_advancements:standalone",
+      "tab": "minecraft:adventure/root",
+      "title": "{\"translate\":\"advancements.adventure.road_sign.title\"}",
+      "icon": "supplementaries:way_sign_oak"
+    },
+    "all_with_you:obtain_backpack": {
+      "owner": "reliable_advancements:standalone",
+      "tab": "minecraft:adventure/root",
+      "title": "{\"translate\":\"advancements.all_with_you.obtain_backpack.title\"}",
+      "icon": "all_with_you:backpack"
+    },
+    "all_with_you:full_backpack": {
+      "owner": "reliable_advancements:standalone",
+      "tab": "minecraft:adventure/root",
+      "title": "{\"translate\":\"advancements.all_with_you.full_backpack.title\"}",
+      "icon": "all_with_you:backpack"
+    },
+    "nomansland:main/find_alchemist_ruins": {
+      "owner": "reliable_advancements:standalone",
+      "tab": "minecraft:adventure/root",
+      "title": "{\"translate\":\"nomansland.advancements.find_alchemist_ruins.title\"}",
+      "icon": "nomansland:ancestral_effigy"
+    },
+    "nomansland:main/dream_friend_moon": {
+      "owner": "reliable_advancements:standalone",
+      "tab": "minecraft:adventure/root",
+      "title": "{\"translate\":\"nomansland.advancements.dream_friend_moon.title\"}",
+      "icon": "nomansland:warding_effigy"
+    },
+    "nomansland:main/collect_ancient_tools": {
+      "owner": "reliable_advancements:standalone",
+      "tab": "minecraft:adventure/root",
+      "title": "{\"translate\":\"nomansland.advancements.collect_ancient_tools.title\"}",
+      "icon": "nomansland:ritual_pick"
+    },
+    "nomansland:main/meet_friend_moon": {
+      "owner": "reliable_advancements:standalone",
+      "tab": "minecraft:adventure/root",
+      "title": "{\"translate\":\"nomansland.advancements.meet_friend_moon.title\"}",
+      "icon": "nomansland:ancient_bronze_mask"
+    },
+    "nomansland:main/buddy_ascension": {
+      "owner": "reliable_advancements:standalone",
+      "tab": "minecraft:adventure/root",
+      "title": "{\"translate\":\"nomansland.advancements.buddy_ascension.title\"}",
+      "icon": "minecraft:red_mushroom"
+    },
+    "nomansland:main/when_pigs_fly": {
+      "owner": "reliable_advancements:standalone",
+      "tab": "minecraft:adventure/root",
+      "title": "{\"translate\":\"nomansland.advancements.when_pigs_fly.title\"}",
+      "icon": "minecraft:saddle"
+    },
+    "supplementaries:adventure/cannon": {
+      "owner": "reliable_advancements:standalone",
+      "tab": "minecraft:adventure/root",
+      "title": "{\"translate\":\"advancements.adventure.cannon.title\"}",
+      "icon": "supplementaries:cannon"
+    },
+    "minecraft:adventure/fall_from_world_height": {
+      "owner": "reliable_advancements:standalone",
+      "tab": "minecraft:adventure/root",
+      "title": "{\"translate\":\"advancements.adventure.fall_from_world_height.title\"}",
+      "icon": "minecraft:water_bucket"
+    },
+    "exposure_polaroid:adventure/instant_classic": {
+      "owner": "reliable_advancements:standalone",
+      "tab": "minecraft:adventure/root",
+      "title": "{\"translate\":\"advancement.exposure_polaroid.instant_classic.title\"}",
+      "icon": "exposure_polaroid:instant_camera"
     }
   },
   "derived_presentation": {

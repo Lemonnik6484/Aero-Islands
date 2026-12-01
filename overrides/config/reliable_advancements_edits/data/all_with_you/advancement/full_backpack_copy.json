@@ -1,0 +1,30 @@
+{
+  "criteria": {
+    "is_full": {
+      "trigger": "all_with_you:full_backpack"
+    }
+  },
+  "requirements": [
+    [
+      "is_full"
+    ]
+  ],
+  "parent": "cp:backpack",
+  "display": {
+    "frame": "goal",
+    "announce_to_chat": false,
+    "hidden": true,
+    "icon": {
+      "id": "all_with_you:backpack",
+      "count": 1
+    },
+    "title": "Full Limits!",
+    "description": "Pack your backpack to the brim"
+  },
+  "rewards": {
+    "experience": 50
+  },
+  "parents": [
+    "cp:backpack"
+  ]
+}

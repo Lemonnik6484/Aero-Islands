@@ -16,7 +16,7 @@
       "impossible"
     ]
   ],
-  "parent": "cp:main",
+  "parent": "cp:satchel",
   "display": {
     "icon": {
       "id": "all_with_you:backpack"
@@ -26,6 +26,6 @@
     "frame": "task"
   },
   "parents": [
-    "cp:main"
+    "cp:satchel"
   ]
 }

@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "id": "satchels:satchel"
+    },
+    "title": "Hotbar expansion",
+    "description": "Get yourself a satchel",
+    "frame": "task"
+  },
+  "criteria": {
+    "": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "satchels:satchel"
+          }
+        ]
+      }
+    }
+  },
+  "parent": "cp:main",
+  "parents": [
+    "cp:main"
+  ],
+  "requirements": [
+    [
+      ""
+    ]
+  ]
+}
